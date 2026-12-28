@@ -4,133 +4,147 @@
     {
       "id": "flagacademy",
       "name": "Mijo's Academy",
-      "version": "5.0.0",
-      "notes": "Six subjects: Geography, Math, Missions, Spanish, Science, Reading",
+      "version": "6.0.0",
+      "notes": "NEW Coding & Logic subject: 30 robot-cuy programming levels!",
       "files": [
         {
           "path": "App/FlagAcademy/config.json",
-          "src": "releases/flagacademy/5.0.0/App/FlagAcademy/config.json",
-          "size": 169,
-          "sha256": "5a586ffe616cc70c0ab6392e8305d4bfd175b64c6df2de01b03b8cf57bb94c5c",
+          "src": "releases/flagacademy/6.0.0/App/FlagAcademy/config.json",
+          "size": 158,
+          "sha256": "fe73327cc37ab993f1ceb710a4d4529f58e599a44dd85bbac435a75db07509ea",
           "mode": "644"
         },
         {
           "path": "App/FlagAcademy/flagacademy",
-          "src": "releases/flagacademy/5.0.0/App/FlagAcademy/flagacademy",
-          "size": 286040,
-          "sha256": "dc89594cb40c6a0c3b37306174906b73fbe086134274f90a21b5b7c35cc59692",
+          "src": "releases/flagacademy/6.0.0/App/FlagAcademy/flagacademy",
+          "size": 338236,
+          "sha256": "48128d96e1f63a87a38d119b94e00645a1d0ef14d11a2a67844ac3cf38bafd53",
           "mode": "755"
         },
         {
           "path": "App/FlagAcademy/icon.png",
-          "src": "releases/flagacademy/5.0.0/App/FlagAcademy/icon.png",
+          "src": "releases/flagacademy/6.0.0/App/FlagAcademy/icon.png",
           "size": 1566,
           "sha256": "93326022a97bc2c770ce02e6e121b7c557515f9147adfe51e6bce65aad346363",
           "mode": "644"
         },
         {
           "path": "App/FlagAcademy/launch.sh",
-          "src": "releases/flagacademy/5.0.0/App/FlagAcademy/launch.sh",
-          "size": 493,
-          "sha256": "02217ead7b55bb0386b3829fb31c0a4d1820facef9e2438baee067b3631d2fc3",
+          "src": "releases/flagacademy/6.0.0/App/FlagAcademy/launch.sh",
+          "size": 496,
+          "sha256": "675a1c0b121e2dc8bf539aeeac66abacacc2e02170aa69efd391dd8f3083525f",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/FlagAcademy/flagacademy",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Games/FlagAcademy/flagacademy",
-          "size": 286040,
-          "sha256": "dc89594cb40c6a0c3b37306174906b73fbe086134274f90a21b5b7c35cc59692",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Games/FlagAcademy/flagacademy",
+          "size": 338236,
+          "sha256": "48128d96e1f63a87a38d119b94e00645a1d0ef14d11a2a67844ac3cf38bafd53",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/FlagAcademy/launch.sh",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Games/FlagAcademy/launch.sh",
-          "size": 493,
-          "sha256": "02217ead7b55bb0386b3829fb31c0a4d1820facef9e2438baee067b3631d2fc3",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Games/FlagAcademy/launch.sh",
+          "size": 496,
+          "sha256": "675a1c0b121e2dc8bf539aeeac66abacacc2e02170aa69efd391dd8f3083525f",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Geography.png",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Geography.png",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Imgs/Mijos Geography.png",
           "size": 1566,
           "sha256": "93326022a97bc2c770ce02e6e121b7c557515f9147adfe51e6bce65aad346363",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Math.png",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Math.png",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Imgs/Mijos Math.png",
           "size": 1981,
           "sha256": "9ac7c4d405dbf1e4190b3dca9605a4097c624f391874ee2bab36b5d360e369c3",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Missions.png",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Missions.png",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Imgs/Mijos Missions.png",
           "size": 2312,
           "sha256": "7164af2d1db525c902c8ebe2c5ef06d0b00c7de20dbde8bb0afbd6e49915da97",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Reading.png",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Reading.png",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Imgs/Mijos Reading.png",
           "size": 2184,
           "sha256": "329019225b4074d3b4d85d7ecc2824aa7003e3493ddfebc8d337624f6563b2a9",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Science.png",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Science.png",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Imgs/Mijos Science.png",
           "size": 2063,
           "sha256": "46341913ed659de153cedb4d70b0708f452aa5bb1d609c9a385e508e4b144717",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Spanish.png",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Spanish.png",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Imgs/Mijos Spanish.png",
           "size": 3212,
           "sha256": "d9ce8bacc837ba51c6cfddc75f8cdd694ebd47cd6f48f0ce6584099add71a58e",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Educational/Mijos Geography.port",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Geography.port",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Geography.port",
           "size": 475,
           "sha256": "759c137bcd661ad3b7dfb5d6804320e31477ac29b1ca6b4fb6441cd4fe8831c8",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Educational/Mijos Math.port",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Math.port",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Math.port",
           "size": 465,
           "sha256": "c68a5580f47f59d4bb824c7e7750770a0953de05863341761e3192f0ecdb99e6",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Educational/Mijos Missions.port",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Missions.port",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Missions.port",
           "size": 473,
           "sha256": "c18ec3b7ba254396f741010f943154f9696b33df8007f68290163ab61fb27a23",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Educational/Mijos Reading.port",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Reading.port",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Reading.port",
           "size": 471,
           "sha256": "ef47a3accbf80bc6c0ecc185d48d38323767255e8eceaa5983576bba4db2f95d",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Educational/Mijos Science.port",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Science.port",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Science.port",
           "size": 471,
           "sha256": "5ac67088b6f2b90a6e2e9ec9793f051cb207a86d5a176639ddd152c953c4e290",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Educational/Mijos Spanish.port",
-          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Spanish.port",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Spanish.port",
           "size": 471,
           "sha256": "e698f515830ef5e9f41cdf6b0da139ada266f7a9d5dae60c9ce09b9c1a8dc9c4",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Coding.png",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Imgs/Mijos Coding.png",
+          "size": 2684,
+          "sha256": "2173bccdd56b23ba107cb31bf9facbe998838163a3f94e4794dac19059f2ff06",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Educational/Mijos Coding.port",
+          "src": "releases/flagacademy/6.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Coding.port",
+          "size": 469,
+          "sha256": "7800d5e46b430b3146bcc938027df24185cb460c42083df54280fafb7a8a11f8",
           "mode": "644"
         }
       ]
@@ -202,61 +216,61 @@
     {
       "id": "carrotracer",
       "name": "Carrot Racer POV",
-      "version": "5.0.0",
-      "notes": "Fair hitboxes, edge graze, jump clears traffic",
+      "version": "6.0.0",
+      "notes": "Jump MUCH higher! Clear traffic with room to spare",
       "files": [
         {
           "path": "App/CarrotRacerPOV/carrotracer",
-          "src": "releases/carrotracer/5.0.0/App/CarrotRacerPOV/carrotracer",
+          "src": "releases/carrotracer/6.0.0/App/CarrotRacerPOV/carrotracer",
           "size": 99952,
-          "sha256": "98e4633dfd900910cdeae00a37fbaf39c72a7a7cfc813a89f2bb0153f0298050",
+          "sha256": "de5df1cacedc212cc8d51beaa2d36f1ceaad5b9c7bd1e9ce20b7aad95ae4d0c2",
           "mode": "755"
         },
         {
           "path": "App/CarrotRacerPOV/config.json",
-          "src": "releases/carrotracer/5.0.0/App/CarrotRacerPOV/config.json",
+          "src": "releases/carrotracer/6.0.0/App/CarrotRacerPOV/config.json",
           "size": 132,
           "sha256": "7747782d271109cc1e015c20fc2f7df885b14b89f4c63aeeee0bd5b0cd4a1ad0",
           "mode": "644"
         },
         {
           "path": "App/CarrotRacerPOV/icon.png",
-          "src": "releases/carrotracer/5.0.0/App/CarrotRacerPOV/icon.png",
+          "src": "releases/carrotracer/6.0.0/App/CarrotRacerPOV/icon.png",
           "size": 1029,
           "sha256": "df5b290fee906b104d62ae8edb035b2106ce195870d0f0ffe22547d7e0bede29",
           "mode": "644"
         },
         {
           "path": "App/CarrotRacerPOV/launch.sh",
-          "src": "releases/carrotracer/5.0.0/App/CarrotRacerPOV/launch.sh",
+          "src": "releases/carrotracer/6.0.0/App/CarrotRacerPOV/launch.sh",
           "size": 710,
           "sha256": "36c8fa690ba6ca62e054841cdfa3a6b9dd6aa67b78c9695094e263c3785110c2",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/CarrotRacerPOV/carrotracer",
-          "src": "releases/carrotracer/5.0.0/Roms/PORTS/Games/CarrotRacerPOV/carrotracer",
+          "src": "releases/carrotracer/6.0.0/Roms/PORTS/Games/CarrotRacerPOV/carrotracer",
           "size": 99952,
-          "sha256": "98e4633dfd900910cdeae00a37fbaf39c72a7a7cfc813a89f2bb0153f0298050",
+          "sha256": "de5df1cacedc212cc8d51beaa2d36f1ceaad5b9c7bd1e9ce20b7aad95ae4d0c2",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/CarrotRacerPOV/launch.sh",
-          "src": "releases/carrotracer/5.0.0/Roms/PORTS/Games/CarrotRacerPOV/launch.sh",
+          "src": "releases/carrotracer/6.0.0/Roms/PORTS/Games/CarrotRacerPOV/launch.sh",
           "size": 897,
           "sha256": "346fdf7bba8419f9086cb26e8a7919eb7105d3534dec707ae82afcfaed877a49",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Racing/Mijos Carrot Racer POV.port",
-          "src": "releases/carrotracer/5.0.0/Roms/PORTS/Shortcuts/Racing/Mijos Carrot Racer POV.port",
+          "src": "releases/carrotracer/6.0.0/Roms/PORTS/Shortcuts/Racing/Mijos Carrot Racer POV.port",
           "size": 476,
           "sha256": "901bbca7b5d3a8137d0d47fbca2c4bb17ae32b1d4d66fb4213caf51829bbdaf2",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Carrot Racer POV.png",
-          "src": "releases/carrotracer/5.0.0/Roms/PORTS/Imgs/Mijos Carrot Racer POV.png",
+          "src": "releases/carrotracer/6.0.0/Roms/PORTS/Imgs/Mijos Carrot Racer POV.png",
           "size": 1029,
           "sha256": "df5b290fee906b104d62ae8edb035b2106ce195870d0f0ffe22547d7e0bede29",
           "mode": "644"
@@ -387,6 +401,70 @@
           "src": "releases/gardenrescue/1.2.0/Roms/PORTS/Shortcuts/Adventure/Mijos Garden Rescue.port",
           "size": 472,
           "sha256": "4f88820fe2af8da2913d97a8b64659d4cbe55ea9da911c3c042221be64f2579d",
+          "mode": "644"
+        }
+      ]
+    },
+    {
+      "id": "cuyclash",
+      "name": "Mijo's Cuy Clash",
+      "version": "1.0.0",
+      "notes": "NEW! Team artillery: Benji vs Lucas, zoom in/out, last team standing",
+      "files": [
+        {
+          "path": "App/CuyClash/config.json",
+          "src": "releases/cuyclash/1.0.0/App/CuyClash/config.json",
+          "size": 156,
+          "sha256": "19332a529f2ac53f166c54696c19017cb183fe7d2019d33847c5a7fa44e32491",
+          "mode": "644"
+        },
+        {
+          "path": "App/CuyClash/cuyclash",
+          "src": "releases/cuyclash/1.0.0/App/CuyClash/cuyclash",
+          "size": 114944,
+          "sha256": "76a2958a753c426ca4937f0c1d273cd5d26d5c0bf9835f5ff5c254e701c2be44",
+          "mode": "755"
+        },
+        {
+          "path": "App/CuyClash/icon.png",
+          "src": "releases/cuyclash/1.0.0/App/CuyClash/icon.png",
+          "size": 3193,
+          "sha256": "2b59751a1e798054c6e9524b124e38c12c8e9b8a10b0843dcf4e6954a83204e9",
+          "mode": "644"
+        },
+        {
+          "path": "App/CuyClash/launch.sh",
+          "src": "releases/cuyclash/1.0.0/App/CuyClash/launch.sh",
+          "size": 353,
+          "sha256": "332d40084902f409c4ecdaf0fb66afe087f3c85ea6a4225151f56e02a84ec522",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/CuyClash/cuyclash",
+          "src": "releases/cuyclash/1.0.0/Roms/PORTS/Games/CuyClash/cuyclash",
+          "size": 114944,
+          "sha256": "76a2958a753c426ca4937f0c1d273cd5d26d5c0bf9835f5ff5c254e701c2be44",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/CuyClash/launch.sh",
+          "src": "releases/cuyclash/1.0.0/Roms/PORTS/Games/CuyClash/launch.sh",
+          "size": 353,
+          "sha256": "332d40084902f409c4ecdaf0fb66afe087f3c85ea6a4225151f56e02a84ec522",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Cuy Clash.png",
+          "src": "releases/cuyclash/1.0.0/Roms/PORTS/Imgs/Mijos Cuy Clash.png",
+          "size": 3193,
+          "sha256": "2b59751a1e798054c6e9524b124e38c12c8e9b8a10b0843dcf4e6954a83204e9",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Party/Mijos Cuy Clash.port",
+          "src": "releases/cuyclash/1.0.0/Roms/PORTS/Shortcuts/Party/Mijos Cuy Clash.port",
+          "size": 460,
+          "sha256": "d3b22d38a9ebb7c325a47c9cfc3beebbdb80a0c208477baaf143d706a4f69260",
           "mode": "644"
         }
       ]

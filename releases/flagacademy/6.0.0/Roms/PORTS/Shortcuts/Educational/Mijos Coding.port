@@ -1,0 +1,31 @@
+#!/bin/sh
+
+# Standalone Ports Script Template
+
+
+# main configuration :
+
+GameName="Mijos Coding"
+
+GameDir="FlagAcademy"
+
+GameExecutable="launch.sh"
+
+GameDataFile="flagacademy"
+
+
+# additional configuration
+
+KillAudioserver=0
+
+PerformanceMode=0
+
+
+# specific to this port :
+
+Arguments="coding"
+
+
+# running command line :
+
+/mnt/SDCARD/Emu/PORTS/launch_standalone.sh "$GameName" "$GameDir" "$GameExecutable" "$Arguments" "$GameDataFile" "$KillAudioserver" "$PerformanceMode"
