@@ -138,61 +138,61 @@
     {
       "id": "starjump",
       "name": "Star Jump Native",
-      "version": "7.0.0",
-      "notes": "New CHAMPION difficulty: thinner clouds for champions",
+      "version": "8.0.0",
+      "notes": "NEW SHRINK mode: clouds get smaller every 500 points!",
       "files": [
         {
           "path": "App/StarJumpNative/config.json",
-          "src": "releases/starjump/7.0.0/App/StarJumpNative/config.json",
+          "src": "releases/starjump/8.0.0/App/StarJumpNative/config.json",
           "size": 117,
           "sha256": "36cbc1ea3be0435a3bbabe084e5b5c8714137766f87f0965e35d0bfbd213f7e6",
           "mode": "644"
         },
         {
           "path": "App/StarJumpNative/icon.png",
-          "src": "releases/starjump/7.0.0/App/StarJumpNative/icon.png",
+          "src": "releases/starjump/8.0.0/App/StarJumpNative/icon.png",
           "size": 1394,
           "sha256": "f9fbbfaaf4aa8d1e5b8b99888c927283f1a7846ea931dc9ed03d462afdefb6d5",
           "mode": "644"
         },
         {
           "path": "App/StarJumpNative/launch.sh",
-          "src": "releases/starjump/7.0.0/App/StarJumpNative/launch.sh",
+          "src": "releases/starjump/8.0.0/App/StarJumpNative/launch.sh",
           "size": 697,
           "sha256": "cf92e9fcc4bf48a39914c0bfd3009ed461e2966cb4a1fdc53589748908736a4b",
           "mode": "755"
         },
         {
           "path": "App/StarJumpNative/starjump",
-          "src": "releases/starjump/7.0.0/App/StarJumpNative/starjump",
-          "size": 56320,
-          "sha256": "48e1c404807d54bbfebaa52df197788f65f32858f728824b6ce87b1ccb412689",
+          "src": "releases/starjump/8.0.0/App/StarJumpNative/starjump",
+          "size": 57912,
+          "sha256": "334c417a46bd9b6e93ab68e6d2a6cdc6c737a57b1800ae4cf4a209c547c1ef5d",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/StarJumpNative/launch.sh",
-          "src": "releases/starjump/7.0.0/Roms/PORTS/Games/StarJumpNative/launch.sh",
+          "src": "releases/starjump/8.0.0/Roms/PORTS/Games/StarJumpNative/launch.sh",
           "size": 943,
           "sha256": "dca9f1d514ff2eede065474b4bed68461ce7e6ed6f23780bb847970f86c8c655",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/StarJumpNative/starjump",
-          "src": "releases/starjump/7.0.0/Roms/PORTS/Games/StarJumpNative/starjump",
-          "size": 56320,
-          "sha256": "48e1c404807d54bbfebaa52df197788f65f32858f728824b6ce87b1ccb412689",
+          "src": "releases/starjump/8.0.0/Roms/PORTS/Games/StarJumpNative/starjump",
+          "size": 57912,
+          "sha256": "334c417a46bd9b6e93ab68e6d2a6cdc6c737a57b1800ae4cf4a209c547c1ef5d",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Reflex/Star Jump Native.port",
-          "src": "releases/starjump/7.0.0/Roms/PORTS/Shortcuts/Reflex/Star Jump Native.port",
+          "src": "releases/starjump/8.0.0/Roms/PORTS/Shortcuts/Reflex/Star Jump Native.port",
           "size": 467,
           "sha256": "1f8805ff0c07b679aef4a61994f59d282c635026b4ecfa63fb7297d594dfe889",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Imgs/Star Jump Native.png",
-          "src": "releases/starjump/7.0.0/Roms/PORTS/Imgs/Star Jump Native.png",
+          "src": "releases/starjump/8.0.0/Roms/PORTS/Imgs/Star Jump Native.png",
           "size": 1394,
           "sha256": "f9fbbfaaf4aa8d1e5b8b99888c927283f1a7846ea931dc9ed03d462afdefb6d5",
           "mode": "644"
@@ -330,61 +330,61 @@
     {
       "id": "gardenrescue",
       "name": "Mijo's Great Garden Rescue",
-      "version": "1.0.0",
-      "notes": "NEW: 12 levels, 4 worlds, Benji and Lucas slots, Vacuum boss",
+      "version": "1.1.0",
+      "notes": "Flag fix: crossing the flag always finishes the level, next level starts by itself, plus a clock in the corner",
       "files": [
         {
           "path": "App/GardenRescue/config.json",
-          "src": "releases/gardenrescue/1.0.0/App/GardenRescue/config.json",
+          "src": "releases/gardenrescue/1.1.0/App/GardenRescue/config.json",
           "size": 138,
           "sha256": "3a383a39bb87788a70329891ecf65a9e22894266f0e520120ef64bd1422866cd",
           "mode": "644"
         },
         {
           "path": "App/GardenRescue/gardenrescue",
-          "src": "releases/gardenrescue/1.0.0/App/GardenRescue/gardenrescue",
-          "size": 180956,
-          "sha256": "fbec47baf16181e5c6249738c9f90396319b48891a6463c1f2a4ca3763294783",
+          "src": "releases/gardenrescue/1.1.0/App/GardenRescue/gardenrescue",
+          "size": 181940,
+          "sha256": "c8dccf86dec0e0fc8225ee987a42a747c9963879a00587b98c6289b8b0c7fbe3",
           "mode": "755"
         },
         {
           "path": "App/GardenRescue/icon.png",
-          "src": "releases/gardenrescue/1.0.0/App/GardenRescue/icon.png",
+          "src": "releases/gardenrescue/1.1.0/App/GardenRescue/icon.png",
           "size": 7853,
           "sha256": "720aa0f270b86b9deb087199bfef9643ef3c304fc521bcdaac0bcf1be15f14f8",
           "mode": "644"
         },
         {
           "path": "App/GardenRescue/launch.sh",
-          "src": "releases/gardenrescue/1.0.0/App/GardenRescue/launch.sh",
+          "src": "releases/gardenrescue/1.1.0/App/GardenRescue/launch.sh",
           "size": 371,
           "sha256": "60770c989eaabed084fc33625c84ba414e52da4172afb2bc39953ec455cf1bce",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/GardenRescue/gardenrescue",
-          "src": "releases/gardenrescue/1.0.0/Roms/PORTS/Games/GardenRescue/gardenrescue",
-          "size": 180956,
-          "sha256": "fbec47baf16181e5c6249738c9f90396319b48891a6463c1f2a4ca3763294783",
+          "src": "releases/gardenrescue/1.1.0/Roms/PORTS/Games/GardenRescue/gardenrescue",
+          "size": 181940,
+          "sha256": "c8dccf86dec0e0fc8225ee987a42a747c9963879a00587b98c6289b8b0c7fbe3",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/GardenRescue/launch.sh",
-          "src": "releases/gardenrescue/1.0.0/Roms/PORTS/Games/GardenRescue/launch.sh",
+          "src": "releases/gardenrescue/1.1.0/Roms/PORTS/Games/GardenRescue/launch.sh",
           "size": 371,
           "sha256": "60770c989eaabed084fc33625c84ba414e52da4172afb2bc39953ec455cf1bce",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Garden Rescue.png",
-          "src": "releases/gardenrescue/1.0.0/Roms/PORTS/Imgs/Mijos Garden Rescue.png",
+          "src": "releases/gardenrescue/1.1.0/Roms/PORTS/Imgs/Mijos Garden Rescue.png",
           "size": 7853,
           "sha256": "720aa0f270b86b9deb087199bfef9643ef3c304fc521bcdaac0bcf1be15f14f8",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Adventure/Mijos Garden Rescue.port",
-          "src": "releases/gardenrescue/1.0.0/Roms/PORTS/Shortcuts/Adventure/Mijos Garden Rescue.port",
+          "src": "releases/gardenrescue/1.1.0/Roms/PORTS/Shortcuts/Adventure/Mijos Garden Rescue.port",
           "size": 472,
           "sha256": "4f88820fe2af8da2913d97a8b64659d4cbe55ea9da911c3c042221be64f2579d",
           "mode": "644"
