@@ -1,0 +1,331 @@
+{
+  "format": 1,
+  "packages": [
+    {
+      "id": "flagacademy",
+      "name": "Mijo's Academy",
+      "version": "5.0.0",
+      "notes": "Six subjects: Geography, Math, Missions, Spanish, Science, Reading",
+      "files": [
+        {
+          "path": "App/FlagAcademy/config.json",
+          "src": "releases/flagacademy/5.0.0/App/FlagAcademy/config.json",
+          "size": 169,
+          "sha256": "5a586ffe616cc70c0ab6392e8305d4bfd175b64c6df2de01b03b8cf57bb94c5c",
+          "mode": "644"
+        },
+        {
+          "path": "App/FlagAcademy/flagacademy",
+          "src": "releases/flagacademy/5.0.0/App/FlagAcademy/flagacademy",
+          "size": 286040,
+          "sha256": "dc89594cb40c6a0c3b37306174906b73fbe086134274f90a21b5b7c35cc59692",
+          "mode": "755"
+        },
+        {
+          "path": "App/FlagAcademy/icon.png",
+          "src": "releases/flagacademy/5.0.0/App/FlagAcademy/icon.png",
+          "size": 1566,
+          "sha256": "93326022a97bc2c770ce02e6e121b7c557515f9147adfe51e6bce65aad346363",
+          "mode": "644"
+        },
+        {
+          "path": "App/FlagAcademy/launch.sh",
+          "src": "releases/flagacademy/5.0.0/App/FlagAcademy/launch.sh",
+          "size": 493,
+          "sha256": "02217ead7b55bb0386b3829fb31c0a4d1820facef9e2438baee067b3631d2fc3",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/FlagAcademy/flagacademy",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Games/FlagAcademy/flagacademy",
+          "size": 286040,
+          "sha256": "dc89594cb40c6a0c3b37306174906b73fbe086134274f90a21b5b7c35cc59692",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/FlagAcademy/launch.sh",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Games/FlagAcademy/launch.sh",
+          "size": 493,
+          "sha256": "02217ead7b55bb0386b3829fb31c0a4d1820facef9e2438baee067b3631d2fc3",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Geography.png",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Geography.png",
+          "size": 1566,
+          "sha256": "93326022a97bc2c770ce02e6e121b7c557515f9147adfe51e6bce65aad346363",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Math.png",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Math.png",
+          "size": 1981,
+          "sha256": "9ac7c4d405dbf1e4190b3dca9605a4097c624f391874ee2bab36b5d360e369c3",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Missions.png",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Missions.png",
+          "size": 2312,
+          "sha256": "7164af2d1db525c902c8ebe2c5ef06d0b00c7de20dbde8bb0afbd6e49915da97",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Reading.png",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Reading.png",
+          "size": 2184,
+          "sha256": "329019225b4074d3b4d85d7ecc2824aa7003e3493ddfebc8d337624f6563b2a9",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Science.png",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Science.png",
+          "size": 2063,
+          "sha256": "46341913ed659de153cedb4d70b0708f452aa5bb1d609c9a385e508e4b144717",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Spanish.png",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Imgs/Mijos Spanish.png",
+          "size": 3212,
+          "sha256": "d9ce8bacc837ba51c6cfddc75f8cdd694ebd47cd6f48f0ce6584099add71a58e",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Educational/Mijos Geography.port",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Geography.port",
+          "size": 475,
+          "sha256": "759c137bcd661ad3b7dfb5d6804320e31477ac29b1ca6b4fb6441cd4fe8831c8",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Educational/Mijos Math.port",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Math.port",
+          "size": 465,
+          "sha256": "c68a5580f47f59d4bb824c7e7750770a0953de05863341761e3192f0ecdb99e6",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Educational/Mijos Missions.port",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Missions.port",
+          "size": 473,
+          "sha256": "c18ec3b7ba254396f741010f943154f9696b33df8007f68290163ab61fb27a23",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Educational/Mijos Reading.port",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Reading.port",
+          "size": 471,
+          "sha256": "ef47a3accbf80bc6c0ecc185d48d38323767255e8eceaa5983576bba4db2f95d",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Educational/Mijos Science.port",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Science.port",
+          "size": 471,
+          "sha256": "5ac67088b6f2b90a6e2e9ec9793f051cb207a86d5a176639ddd152c953c4e290",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Educational/Mijos Spanish.port",
+          "src": "releases/flagacademy/5.0.0/Roms/PORTS/Shortcuts/Educational/Mijos Spanish.port",
+          "size": 471,
+          "sha256": "e698f515830ef5e9f41cdf6b0da139ada266f7a9d5dae60c9ce09b9c1a8dc9c4",
+          "mode": "644"
+        }
+      ]
+    },
+    {
+      "id": "starjump",
+      "name": "Star Jump Native",
+      "version": "6.0.0",
+      "notes": "Easy, Normal and Hard cloud sizes",
+      "files": [
+        {
+          "path": "App/StarJumpNative/config.json",
+          "src": "releases/starjump/6.0.0/App/StarJumpNative/config.json",
+          "size": 117,
+          "sha256": "36cbc1ea3be0435a3bbabe084e5b5c8714137766f87f0965e35d0bfbd213f7e6",
+          "mode": "644"
+        },
+        {
+          "path": "App/StarJumpNative/icon.png",
+          "src": "releases/starjump/6.0.0/App/StarJumpNative/icon.png",
+          "size": 1394,
+          "sha256": "f9fbbfaaf4aa8d1e5b8b99888c927283f1a7846ea931dc9ed03d462afdefb6d5",
+          "mode": "644"
+        },
+        {
+          "path": "App/StarJumpNative/launch.sh",
+          "src": "releases/starjump/6.0.0/App/StarJumpNative/launch.sh",
+          "size": 697,
+          "sha256": "cf92e9fcc4bf48a39914c0bfd3009ed461e2966cb4a1fdc53589748908736a4b",
+          "mode": "755"
+        },
+        {
+          "path": "App/StarJumpNative/starjump",
+          "src": "releases/starjump/6.0.0/App/StarJumpNative/starjump",
+          "size": 55656,
+          "sha256": "4a2ce227a980d3ae2182f16bd8d2295c58332abc97c19a742304658bb7c55cb0",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/StarJumpNative/launch.sh",
+          "src": "releases/starjump/6.0.0/Roms/PORTS/Games/StarJumpNative/launch.sh",
+          "size": 943,
+          "sha256": "dca9f1d514ff2eede065474b4bed68461ce7e6ed6f23780bb847970f86c8c655",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/StarJumpNative/starjump",
+          "src": "releases/starjump/6.0.0/Roms/PORTS/Games/StarJumpNative/starjump",
+          "size": 55656,
+          "sha256": "4a2ce227a980d3ae2182f16bd8d2295c58332abc97c19a742304658bb7c55cb0",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Reflex/Star Jump Native.port",
+          "src": "releases/starjump/6.0.0/Roms/PORTS/Shortcuts/Reflex/Star Jump Native.port",
+          "size": 467,
+          "sha256": "1f8805ff0c07b679aef4a61994f59d282c635026b4ecfa63fb7297d594dfe889",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Star Jump Native.png",
+          "src": "releases/starjump/6.0.0/Roms/PORTS/Imgs/Star Jump Native.png",
+          "size": 1394,
+          "sha256": "f9fbbfaaf4aa8d1e5b8b99888c927283f1a7846ea931dc9ed03d462afdefb6d5",
+          "mode": "644"
+        }
+      ]
+    },
+    {
+      "id": "carrotracer",
+      "name": "Carrot Racer POV",
+      "version": "5.0.0",
+      "notes": "Fair hitboxes, edge graze, jump clears traffic",
+      "files": [
+        {
+          "path": "App/CarrotRacerPOV/carrotracer",
+          "src": "releases/carrotracer/5.0.0/App/CarrotRacerPOV/carrotracer",
+          "size": 99952,
+          "sha256": "98e4633dfd900910cdeae00a37fbaf39c72a7a7cfc813a89f2bb0153f0298050",
+          "mode": "755"
+        },
+        {
+          "path": "App/CarrotRacerPOV/config.json",
+          "src": "releases/carrotracer/5.0.0/App/CarrotRacerPOV/config.json",
+          "size": 132,
+          "sha256": "7747782d271109cc1e015c20fc2f7df885b14b89f4c63aeeee0bd5b0cd4a1ad0",
+          "mode": "644"
+        },
+        {
+          "path": "App/CarrotRacerPOV/icon.png",
+          "src": "releases/carrotracer/5.0.0/App/CarrotRacerPOV/icon.png",
+          "size": 1029,
+          "sha256": "df5b290fee906b104d62ae8edb035b2106ce195870d0f0ffe22547d7e0bede29",
+          "mode": "644"
+        },
+        {
+          "path": "App/CarrotRacerPOV/launch.sh",
+          "src": "releases/carrotracer/5.0.0/App/CarrotRacerPOV/launch.sh",
+          "size": 710,
+          "sha256": "36c8fa690ba6ca62e054841cdfa3a6b9dd6aa67b78c9695094e263c3785110c2",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/CarrotRacerPOV/carrotracer",
+          "src": "releases/carrotracer/5.0.0/Roms/PORTS/Games/CarrotRacerPOV/carrotracer",
+          "size": 99952,
+          "sha256": "98e4633dfd900910cdeae00a37fbaf39c72a7a7cfc813a89f2bb0153f0298050",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/CarrotRacerPOV/launch.sh",
+          "src": "releases/carrotracer/5.0.0/Roms/PORTS/Games/CarrotRacerPOV/launch.sh",
+          "size": 897,
+          "sha256": "346fdf7bba8419f9086cb26e8a7919eb7105d3534dec707ae82afcfaed877a49",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Racing/Mijos Carrot Racer POV.port",
+          "src": "releases/carrotracer/5.0.0/Roms/PORTS/Shortcuts/Racing/Mijos Carrot Racer POV.port",
+          "size": 476,
+          "sha256": "901bbca7b5d3a8137d0d47fbca2c4bb17ae32b1d4d66fb4213caf51829bbdaf2",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Carrot Racer POV.png",
+          "src": "releases/carrotracer/5.0.0/Roms/PORTS/Imgs/Mijos Carrot Racer POV.png",
+          "size": 1029,
+          "sha256": "df5b290fee906b104d62ae8edb035b2106ce195870d0f0ffe22547d7e0bede29",
+          "mode": "644"
+        }
+      ]
+    },
+    {
+      "id": "cometcourier",
+      "name": "Comet Courier",
+      "version": "2.0.0",
+      "notes": "Deliver packages among the stars",
+      "files": [
+        {
+          "path": "App/CometCourier/cometcourier",
+          "src": "releases/cometcourier/2.0.0/App/CometCourier/cometcourier",
+          "size": 80848,
+          "sha256": "a8e4be17faafaed5ad8fe7445c0a9fb4426304553622b71451542b898b93d476",
+          "mode": "755"
+        },
+        {
+          "path": "App/CometCourier/config.json",
+          "src": "releases/cometcourier/2.0.0/App/CometCourier/config.json",
+          "size": 138,
+          "sha256": "35959e2675fefe8beff0890a190021918140dfc115b0f763b5cdf0a7fc290a68",
+          "mode": "644"
+        },
+        {
+          "path": "App/CometCourier/icon.png",
+          "src": "releases/cometcourier/2.0.0/App/CometCourier/icon.png",
+          "size": 1572,
+          "sha256": "531037ee52509c1ef5995fc5927631ca054c4abd28dce3af705531cb42abf287",
+          "mode": "644"
+        },
+        {
+          "path": "App/CometCourier/launch.sh",
+          "src": "releases/cometcourier/2.0.0/App/CometCourier/launch.sh",
+          "size": 369,
+          "sha256": "362aa05b77c9274ef5f3d60938e77d985e1ff07f9ab50e74e712c247983c6237",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/CometCourier/cometcourier",
+          "src": "releases/cometcourier/2.0.0/Roms/PORTS/Games/CometCourier/cometcourier",
+          "size": 80848,
+          "sha256": "a8e4be17faafaed5ad8fe7445c0a9fb4426304553622b71451542b898b93d476",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/CometCourier/launch.sh",
+          "src": "releases/cometcourier/2.0.0/Roms/PORTS/Games/CometCourier/launch.sh",
+          "size": 369,
+          "sha256": "362aa05b77c9274ef5f3d60938e77d985e1ff07f9ab50e74e712c247983c6237",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Arcade/Mijos Comet Courier.port",
+          "src": "releases/cometcourier/2.0.0/Roms/PORTS/Shortcuts/Arcade/Mijos Comet Courier.port",
+          "size": 472,
+          "sha256": "58f352b02454c73ab59e6f98e39ccdff978dbecb781c02a851c67d48d42672e2",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Comet Courier.png",
+          "src": "releases/cometcourier/2.0.0/Roms/PORTS/Imgs/Mijos Comet Courier.png",
+          "size": 1546,
+          "sha256": "8b9e23615fedec0364b8336dc6016a008ee73f10992bc847a3f54672002e7b48",
+          "mode": "644"
+        }
+      ]
+    }
+  ]
+}

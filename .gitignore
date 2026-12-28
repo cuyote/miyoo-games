@@ -1,0 +1,6 @@
+# Never commit keys or saves
+*.pem
+*private*
+save.txt
+*.log
+.DS_Store
