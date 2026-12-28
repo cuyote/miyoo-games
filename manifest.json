@@ -330,61 +330,61 @@
     {
       "id": "gardenrescue",
       "name": "Mijo's Great Garden Rescue",
-      "version": "1.1.0",
-      "notes": "Flag fix: crossing the flag always finishes the level, next level starts by itself, plus a clock in the corner",
+      "version": "1.2.0",
+      "notes": "24 NEW LEVELS! 8 new worlds, EXIT doors, Vacuum rematch",
       "files": [
         {
           "path": "App/GardenRescue/config.json",
-          "src": "releases/gardenrescue/1.1.0/App/GardenRescue/config.json",
+          "src": "releases/gardenrescue/1.2.0/App/GardenRescue/config.json",
           "size": 138,
           "sha256": "3a383a39bb87788a70329891ecf65a9e22894266f0e520120ef64bd1422866cd",
           "mode": "644"
         },
         {
           "path": "App/GardenRescue/gardenrescue",
-          "src": "releases/gardenrescue/1.1.0/App/GardenRescue/gardenrescue",
-          "size": 181940,
-          "sha256": "c8dccf86dec0e0fc8225ee987a42a747c9963879a00587b98c6289b8b0c7fbe3",
+          "src": "releases/gardenrescue/1.2.0/App/GardenRescue/gardenrescue",
+          "size": 202096,
+          "sha256": "d5b312835a19140c7d4a3f2137140c8254bbdb605b77825ddd3a96b5fa28b34d",
           "mode": "755"
         },
         {
           "path": "App/GardenRescue/icon.png",
-          "src": "releases/gardenrescue/1.1.0/App/GardenRescue/icon.png",
+          "src": "releases/gardenrescue/1.2.0/App/GardenRescue/icon.png",
           "size": 7853,
           "sha256": "720aa0f270b86b9deb087199bfef9643ef3c304fc521bcdaac0bcf1be15f14f8",
           "mode": "644"
         },
         {
           "path": "App/GardenRescue/launch.sh",
-          "src": "releases/gardenrescue/1.1.0/App/GardenRescue/launch.sh",
+          "src": "releases/gardenrescue/1.2.0/App/GardenRescue/launch.sh",
           "size": 371,
           "sha256": "60770c989eaabed084fc33625c84ba414e52da4172afb2bc39953ec455cf1bce",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/GardenRescue/gardenrescue",
-          "src": "releases/gardenrescue/1.1.0/Roms/PORTS/Games/GardenRescue/gardenrescue",
-          "size": 181940,
-          "sha256": "c8dccf86dec0e0fc8225ee987a42a747c9963879a00587b98c6289b8b0c7fbe3",
+          "src": "releases/gardenrescue/1.2.0/Roms/PORTS/Games/GardenRescue/gardenrescue",
+          "size": 202096,
+          "sha256": "d5b312835a19140c7d4a3f2137140c8254bbdb605b77825ddd3a96b5fa28b34d",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/GardenRescue/launch.sh",
-          "src": "releases/gardenrescue/1.1.0/Roms/PORTS/Games/GardenRescue/launch.sh",
+          "src": "releases/gardenrescue/1.2.0/Roms/PORTS/Games/GardenRescue/launch.sh",
           "size": 371,
           "sha256": "60770c989eaabed084fc33625c84ba414e52da4172afb2bc39953ec455cf1bce",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Garden Rescue.png",
-          "src": "releases/gardenrescue/1.1.0/Roms/PORTS/Imgs/Mijos Garden Rescue.png",
+          "src": "releases/gardenrescue/1.2.0/Roms/PORTS/Imgs/Mijos Garden Rescue.png",
           "size": 7853,
           "sha256": "720aa0f270b86b9deb087199bfef9643ef3c304fc521bcdaac0bcf1be15f14f8",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Adventure/Mijos Garden Rescue.port",
-          "src": "releases/gardenrescue/1.1.0/Roms/PORTS/Shortcuts/Adventure/Mijos Garden Rescue.port",
+          "src": "releases/gardenrescue/1.2.0/Roms/PORTS/Shortcuts/Adventure/Mijos Garden Rescue.port",
           "size": 472,
           "sha256": "4f88820fe2af8da2913d97a8b64659d4cbe55ea9da911c3c042221be64f2579d",
           "mode": "644"
