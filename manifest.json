@@ -468,6 +468,70 @@
           "mode": "644"
         }
       ]
+    },
+    {
+      "id": "burrow3d",
+      "name": "Mijo's Burrow 3D",
+      "version": "1.0.0",
+      "notes": "NEW! Explore the burrow in real 3D: doors, keys, secret walls",
+      "files": [
+        {
+          "path": "App/Burrow3D/config.json",
+          "src": "releases/burrow3d/1.0.0/App/Burrow3D/config.json",
+          "size": 166,
+          "sha256": "5060bf62177336f33e1f02e9b5da5116aa592575bc2ee38428bd15d7b1fcfce6",
+          "mode": "644"
+        },
+        {
+          "path": "App/Burrow3D/burrow3d",
+          "src": "releases/burrow3d/1.0.0/App/Burrow3D/burrow3d",
+          "size": 81112,
+          "sha256": "c25dab2d60d7f4e60d6059ef047acf1eaf9372b9e02aeb6c11d76028ead06b1b",
+          "mode": "755"
+        },
+        {
+          "path": "App/Burrow3D/icon.png",
+          "src": "releases/burrow3d/1.0.0/App/Burrow3D/icon.png",
+          "size": 5737,
+          "sha256": "9bc6fe459267e4e415b4a76d6080ca3d733b7952ec3b1bfb7bb1a913473d9f5d",
+          "mode": "644"
+        },
+        {
+          "path": "App/Burrow3D/launch.sh",
+          "src": "releases/burrow3d/1.0.0/App/Burrow3D/launch.sh",
+          "size": 353,
+          "sha256": "d14d1fb0c2d5176ad80824285da9153f6fbdc33568b12e84dcf85a67f5c96a8b",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/Burrow3D/burrow3d",
+          "src": "releases/burrow3d/1.0.0/Roms/PORTS/Games/Burrow3D/burrow3d",
+          "size": 81112,
+          "sha256": "c25dab2d60d7f4e60d6059ef047acf1eaf9372b9e02aeb6c11d76028ead06b1b",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Games/Burrow3D/launch.sh",
+          "src": "releases/burrow3d/1.0.0/Roms/PORTS/Games/Burrow3D/launch.sh",
+          "size": 353,
+          "sha256": "d14d1fb0c2d5176ad80824285da9153f6fbdc33568b12e84dcf85a67f5c96a8b",
+          "mode": "755"
+        },
+        {
+          "path": "Roms/PORTS/Imgs/Mijos Burrow 3D.png",
+          "src": "releases/burrow3d/1.0.0/Roms/PORTS/Imgs/Mijos Burrow 3D.png",
+          "size": 5737,
+          "sha256": "9bc6fe459267e4e415b4a76d6080ca3d733b7952ec3b1bfb7bb1a913473d9f5d",
+          "mode": "644"
+        },
+        {
+          "path": "Roms/PORTS/Shortcuts/Adventure/Mijos Burrow 3D.port",
+          "src": "releases/burrow3d/1.0.0/Roms/PORTS/Shortcuts/Adventure/Mijos Burrow 3D.port",
+          "size": 460,
+          "sha256": "2fc52ccecbf14ac2d9fc1ccca358c19ecb2cec8cc3233a16bf51c818166025a6",
+          "mode": "644"
+        }
+      ]
     }
   ]
 }
