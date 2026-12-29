@@ -600,61 +600,61 @@
     {
       "id": "cuysoccer",
       "name": "Mijo's Cuy Cup Soccer",
-      "version": "1.0.0",
-      "notes": "NEW! 3D soccer: 4 stadiums, 6 teams, Golden Carrot Cup",
+      "version": "2.0.0",
+      "notes": "Camera follows your player! L2/R2 wide view",
       "files": [
         {
           "path": "App/CuySoccer/config.json",
-          "src": "releases/cuysoccer/1.0.0/App/CuySoccer/config.json",
+          "src": "releases/cuysoccer/2.0.0/App/CuySoccer/config.json",
           "size": 182,
           "sha256": "9c2bbf0617331e3387578ce93d6ede84593e60d4a2400a5c3d0d88ed2f8a050b",
           "mode": "644"
         },
         {
           "path": "App/CuySoccer/cuysoccer",
-          "src": "releases/cuysoccer/1.0.0/App/CuySoccer/cuysoccer",
-          "size": 145308,
-          "sha256": "03583ec2a2ce02844e61752a12851872136c6edf8b52546ba7de97b684892772",
+          "src": "releases/cuysoccer/2.0.0/App/CuySoccer/cuysoccer",
+          "size": 147772,
+          "sha256": "f4d0646803d5e909867b29d3bb347f4648604a8063b9ef5459bcc4306e048f90",
           "mode": "755"
         },
         {
           "path": "App/CuySoccer/icon.png",
-          "src": "releases/cuysoccer/1.0.0/App/CuySoccer/icon.png",
+          "src": "releases/cuysoccer/2.0.0/App/CuySoccer/icon.png",
           "size": 4482,
           "sha256": "bb80e57574ba90adb01ecd158b204e08490fa89376d332f1e11f0ef30cfa5799",
           "mode": "644"
         },
         {
           "path": "App/CuySoccer/launch.sh",
-          "src": "releases/cuysoccer/1.0.0/App/CuySoccer/launch.sh",
+          "src": "releases/cuysoccer/2.0.0/App/CuySoccer/launch.sh",
           "size": 360,
           "sha256": "7b9c53785d5efe03f6ae58348d286be3eac375c97a66f4f0eb0bbf8812f4c7b9",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/CuySoccer/cuysoccer",
-          "src": "releases/cuysoccer/1.0.0/Roms/PORTS/Games/CuySoccer/cuysoccer",
-          "size": 145308,
-          "sha256": "03583ec2a2ce02844e61752a12851872136c6edf8b52546ba7de97b684892772",
+          "src": "releases/cuysoccer/2.0.0/Roms/PORTS/Games/CuySoccer/cuysoccer",
+          "size": 147772,
+          "sha256": "f4d0646803d5e909867b29d3bb347f4648604a8063b9ef5459bcc4306e048f90",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Games/CuySoccer/launch.sh",
-          "src": "releases/cuysoccer/1.0.0/Roms/PORTS/Games/CuySoccer/launch.sh",
+          "src": "releases/cuysoccer/2.0.0/Roms/PORTS/Games/CuySoccer/launch.sh",
           "size": 360,
           "sha256": "7b9c53785d5efe03f6ae58348d286be3eac375c97a66f4f0eb0bbf8812f4c7b9",
           "mode": "755"
         },
         {
           "path": "Roms/PORTS/Imgs/Mijos Cuy Cup Soccer.png",
-          "src": "releases/cuysoccer/1.0.0/Roms/PORTS/Imgs/Mijos Cuy Cup Soccer.png",
+          "src": "releases/cuysoccer/2.0.0/Roms/PORTS/Imgs/Mijos Cuy Cup Soccer.png",
           "size": 4482,
           "sha256": "bb80e57574ba90adb01ecd158b204e08490fa89376d332f1e11f0ef30cfa5799",
           "mode": "644"
         },
         {
           "path": "Roms/PORTS/Shortcuts/Sports/Mijos Cuy Cup Soccer.port",
-          "src": "releases/cuysoccer/1.0.0/Roms/PORTS/Shortcuts/Sports/Mijos Cuy Cup Soccer.port",
+          "src": "releases/cuysoccer/2.0.0/Roms/PORTS/Shortcuts/Sports/Mijos Cuy Cup Soccer.port",
           "size": 467,
           "sha256": "c0ece3a05989a5de1d4147ae6ac46d6b64222dce715f300300e154e05d9c488b",
           "mode": "644"
